@@ -4,7 +4,7 @@
 <img width="100%" src="banner.gif" alt="Satyarth Shukla Banner" />
 
 <!-- Typing animation -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Satyarth+%F0%9F%91%8B;BCA+2nd+Year+%7C+4th+Semester;AI+%26+ML+Specialization+%F0%9F%A4%96;Data+Science+%7C+AWS+Bedrock+%7C+Python;Always+learning%2C+always+building+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Satyarth+%F0%9F%91%8B;BCA+3rd+Year+%7C+5th+Semester;AI+%26+ML+Specialization+%F0%9F%A4%96;Data+Science+%7C+AWS+Bedrock+%7C+Python;Always+learning%2C+always+building+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 </div>
 
@@ -14,7 +14,7 @@
 
 ```javascript
 const satyarth = {
-  education:      "BCA — 2nd Year, 4th Semester (AI & ML Specialization)",
+  education:      "BCA — 3rd Year, 5th Semester (AI & ML Specialization)",
   program:        "BCA (3-Year Degree) — Specialization: AI, ML & Data Science",
   location:       "Ujjain, Madhya Pradesh 🇮🇳",
   currentFocus:   "Machine Learning, Data Science & AI Applications",
@@ -58,9 +58,29 @@ const satyarth = {
 
 ---
 
-## 🌟 Featured Project
+## 🌟 Featured Projects
 
 <div align="center">
+
+### 🧾 AccessProof — Delivery Proof for Digital Sellers
+
+[![accessproof](https://github-readme-stats.vercel.app/api/pin/?username=satyarthshukla500&repo=accessproof&theme=radical&hide_border=true&bg_color=0D1117&title_color=00C9A7&icon_color=00B4D8&text_color=ffffff)](https://github.com/satyarthshukla500/accessproof)
+
+> Web app for people who sell digital products through PayPal. It records that a buyer got their download and builds an evidence pack if a dispute is opened. Runs on the PayPal sandbox.
+>
+> **Stack:** Python · PayPal REST API · HTML · JavaScript
+>
+> [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-00C9A7?style=for-the-badge)](https://accessproof-g642.onrender.com)  [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/satyarthshukla500/accessproof)
+
+### 🔐 qnx-cbom — Cryptography Inventory for QNX
+
+[![qnx-cbom](https://github-readme-stats.vercel.app/api/pin/?username=satyarthshukla500&repo=qnx-cbom&theme=radical&hide_border=true&bg_color=0D1117&title_color=00C9A7&icon_color=00B4D8&text_color=ffffff)](https://github.com/satyarthshukla500/qnx-cbom)
+
+> Lists the cryptographic components of a QNX 8.0 image, checks which libraries the running system loads, and explains what to fix. Its exit code makes it usable in CI.
+>
+> **Stack:** Python · Shell · QNX 8.0 · QEMU
+>
+> [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/satyarthshukla500/qnx-cbom)
 
 ### 🔭 Nebula AI — Multi-Workspace AI SaaS Platform
 
@@ -72,7 +92,7 @@ const satyarth = {
 >
 > **Stack:** Next.js 14 · AWS Bedrock · DynamoDB · S3 · Rekognition · SageMaker · MongoDB Atlas · Supabase · Groq
 >
-> [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-00C9A7?style=for-the-badge)](https://github.com/satyarthshukla500/nebula-ai)  [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/satyarthshukla500/nebula-ai)
+> [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/satyarthshukla500/nebula-ai)
 
 </div>
 
@@ -107,7 +127,7 @@ const satyarth = {
 
 ## 🎯 Currently
 
-- 🔭 Working on **Nebula AI** — AI SaaS with AWS Bedrock
+- 🔭 Working on **qnx-cbom** — cryptography inventory for QNX
 - 🌱 Learning **Machine Learning, Data Science & Python**
 - 💬 Ask me about **Python, ML, AWS, Data Analysis**
 - 🤝 Looking to **collaborate on AI/ML & EdTech projects**
